@@ -1,5 +1,12 @@
 {
-  "dependencies": {
-    "react-router-dom": "^7.15.0"
-  }
+    "name": "spices-landing-root",
+    "private": true,
+    "workspaces": [
+        "spices-landing"
+    ],
+    "scripts": {
+        "dev": "npm --workspace spices-landing run dev",
+        "build": "npm --workspace spices-landing run build",
+        "preview": "npm --workspace spices-landing run preview"
+    }
 }
