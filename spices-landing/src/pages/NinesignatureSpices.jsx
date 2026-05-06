@@ -100,7 +100,7 @@ function SpicesNavbar() {
                 <div style={{ display: "flex", gap: "0.25rem", alignItems: "center" }}>
                     <Link to="/spices-range" style={linkStyle}>Home</Link>
                     <Link to="/ninesignaturespices" style={linkStyle}>Range of Spices</Link>
-                    <Link to="/" style={linkStyle}>Range of Oils</Link>
+
                     <Link to="/contact" style={linkStyle}>Contact</Link>
                 </div>
             </div>

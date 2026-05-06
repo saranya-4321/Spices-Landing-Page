@@ -26,6 +26,12 @@ const T = {
 const css = `
   @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Lora:wght@400;500&display=swap');
 
+  .container-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
   .contact-wrap {
     min-height: 100vh;
     display: grid;

@@ -23,8 +23,8 @@ const T = {
 
 /* ─── IMAGES ─── */
 const IMG = {
-    heroBanner: '/images/spicebannerimage.svg',
-    heritage1: '/images/spices-banner-image.svg',
+    heroBanner: '/images/spicebannerimage.jpeg',
+    heritage1: '/images/spices-banner-image.jpg',
     heritage2: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=600&q=85',
     band: '/images/sustainability-image.jpeg',
 }
@@ -64,10 +64,18 @@ const css = `
   .why-card { transition: all 0.3s ease; }
   .why-card:hover { background: #F0FAF4 !important; border-color: #40916C !important; }
 
-  .cert-pill { transition: all 0.3s ease; cursor: default; }
+  .cert-pill { transition: all 0.3s ease; cursor: default; width: 100%; }
   .cert-pill:hover { background: #1B4332 !important; }
   .cert-pill:hover .cl { color: #fff !important; }
   .cert-pill:hover .cs { color: rgba(255,255,255,0.6) !important; }
+
+  .cert-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+    justify-items: start;
+    align-items: start;
+  }
 
   .spice-grid {
     display: grid;
@@ -139,7 +147,7 @@ export default function SpicesLanding() {
             <style>{css}</style>
             <SpicesNavbar />
 
-            <section style={{ position: 'relative', height: '92vh', display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden', background: '#000', borderBottom: `4px solid ${T.gold}` }}>
+            <section style={{ position: 'relative', height: '92vh', display: 'flex', alignItems: 'center', justifyContent: 'flex-start', overflow: 'hidden', background: '#000', borderBottom: `4px solid ${T.gold}`, paddingLeft: '2rem' }}>
                 <img
                     src={IMG.heroBanner}
                     alt="Premium Indian spices"

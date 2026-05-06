@@ -8,117 +8,111 @@ const brand = {
     website: 'www.velmoraoilsandspices.com',
 }
 
+const footerStyles = {
+    background: '#fff',
+    borderTop: '1px solid rgba(27,67,50,0.1)',
+    color: '#1B4332',
+}
+
+const footerContainer = {
+    maxWidth: '1200px',
+    margin: '0 auto',
+    padding: '3rem 2rem',
+    display: 'grid',
+    gap: '1.5rem',
+    gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
+}
+
+const sectionHeading = {
+    fontSize: '1rem',
+    marginBottom: '1rem',
+    fontWeight: 700,
+}
+
+const linkStyle = {
+    color: '#1B4332',
+    textDecoration: 'none',
+    fontSize: '0.95rem',
+}
+
+const smallText = {
+    fontSize: '0.9rem',
+    color: 'rgba(27,67,50,0.8)',
+    lineHeight: 1.6,
+}
+
 export default function Footer() {
     return (
-        <footer className="mt-16 border-t border-forest/10 bg-white/40 backdrop-blur">
-            <div className="container-page py-12 grid gap-10 lg:grid-cols-12">
-                <div className="lg:col-span-4">
-                    <Link to="/" className="inline-flex items-center gap-2">
+        <footer style={footerStyles}>
+            <div style={footerContainer}>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+                    <Link to="/" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.75rem', textDecoration: 'none' }}>
                         <img
                             src={brand.logo}
                             alt={`${brand.name} logo`}
-                            className="h-12 w-12 rounded-2xl shadow-soft "
+                            style={{ width: '48px', height: '48px', borderRadius: '14px', objectFit: 'cover' }}
                         />
-                        <span className="leading-tight">
-                            <span className="block font-body text-[12px] tracking-[0.34em] uppercase text-charcoal/70">
-                                Essential Oils and spices
-                            </span>
-                            <span className="block font-heading text-3xl tracking-[0.08em] text-charcoal">
+                        <div>
+                            <p style={{ margin: 0, fontSize: '0.7rem', letterSpacing: '0.25em', textTransform: 'uppercase', color: 'rgba(27,67,50,0.7)' }}>
+                                Essential Oils and Spices
+                            </p>
+                            <p style={{ margin: 0, fontSize: '1.8rem', fontWeight: 700, letterSpacing: '0.04em', color: 'rgb(45, 106, 79)' }}>
                                 {brand.name}
-                            </span>
-                        </span>
+                            </p>
+                        </div>
                     </Link>
-                    <p className="mt-3 text-sm text-charcoal/75 max-w-md">
-                        Discover premium essential oils and exotic spices at Velmora. Our pure, therapeutic-grade essential oils are steam-distilled and chemical-free. We also offer handpicked natural spices — perfect for your kitchen and wellness needs. Shop online with fast delivery across India.
+                    <p style={{ ...smallText, maxWidth: '28rem' }}>
+                        Discover premium essential oils and exotic spices at Velmora. Our pure, therapeutic-grade essential oils are steam-distilled and chemical-free. We also offer handpicked natural spices — perfect for your kitchen and wellness needs.
                     </p>
-                    <div className="mt-5 flex items-center gap-4">
+                    <div style={{ display: 'flex', gap: '1rem' }}>
                         <a href="https://www.instagram.com/velmora.oils.spices?igsh=cXN5NDZ5MjkzOWJ6&utm_source=qr" aria-label="Instagram">
-                            <img src="/images/instagram.png" alt="Instagram" className="h-7 w-7 opacity-70 hover:opacity-100 transition-opacity" />
+                            <img src="/images/instagram.png" alt="Instagram" style={{ width: '28px', height: '28px', opacity: 0.8 }} />
                         </a>
                         <a href="https://www.facebook.com/profile.php?id=61582187160767" aria-label="Facebook">
-                            <img src="/images/facebook.png" alt="Facebook" className="h-7 w-7 object-cover rounded-full opacity-70 hover:opacity-100 transition-opacity" />
+                            <img src="/images/facebook.png" alt="Facebook" style={{ width: '28px', height: '28px', opacity: 0.8, borderRadius: '999px' }} />
                         </a>
                         <a href="https://www.linkedin.com/in/kamesh-raj-a238933b4?utm_source=share_via&utm_content=profile&utm_medium=member_android" aria-label="LinkedIn">
-                            <img src="/images/linkedin.png" alt="LinkedIn" className="h-7 w-7 opacity-70 hover:opacity-100 transition-opacity" />
+                            <img src="/images/linkedin.png" alt="LinkedIn" style={{ width: '28px', height: '28px', opacity: 0.8 }} />
                         </a>
                     </div>
                 </div>
-                <div className="lg:col-span-2">
-                    <h3 className="font-heading text-lg">About</h3>
-                    <ul className="mt-3 space-y-2 text-sm">
-                        <li className="text-charcoal/75">Pure Essential Oils</li>
-                        <li className="text-charcoal/75">Therapeutic Grade</li>
-                        <li className="text-charcoal/75">Organic & Natural</li>
-                        <li className="text-charcoal/75">Aromatherapy Benefits</li>
+
+                <div>
+                    <h3 style={sectionHeading}>About</h3>
+                    <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: '0.75rem' }}>
+                        <li><span style={linkStyle}>Pure Essential Oils</span></li>
+                        <li><span style={linkStyle}>Therapeutic Grade</span></li>
+                        <li><span style={linkStyle}>Organic & Natural</span></li>
+                        <li><span style={linkStyle}>Aromatherapy Benefits</span></li>
                     </ul>
                 </div>
 
-                <div className="lg:col-span-2">
-                    <h3 className="font-heading text-lg">Quick Links</h3>
-                    <ul className="mt-3 space-y-2 text-sm">
-                        <li>
-                            <Link className="text-charcoal/75 hover:text-charcoal" to="/shop">
-                                Shop
-                            </Link>
-                        </li>
-                        <li>
-                            <Link className="text-charcoal/75 hover:text-charcoal" to="/about">
-                                About
-                            </Link>
-                        </li>
-                        <li>
-                            <Link className="text-charcoal/75 hover:text-charcoal" to="/contact">
-                                Contact
-                            </Link>
-                        </li>
-                        <li>
-                            <Link className="text-charcoal/75 hover:text-charcoal" to="/cart">
-                                Track Order
-                            </Link>
-                        </li>
+                <div>
+                    <h3 style={sectionHeading}>Quick Links</h3>
+                    <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: '0.75rem' }}>
+                        <li><Link to="/spices-range" style={linkStyle}>Home</Link></li>
+                        <li><Link to="/ninesignaturespices" style={linkStyle}>Range of Spices</Link></li>
+                        <li><Link to="/contact" style={linkStyle}>Contact</Link></li>
                     </ul>
                 </div>
 
-                <div className="lg:col-span-2">
-                    <h3 className="font-heading text-lg">Categories</h3>
-                    <ul className="mt-3 space-y-2 text-sm">
-                        <li>
-                            <Link className="text-charcoal/75 hover:text-charcoal" to="/shop?category=Essential Oils">
-                                Essential Oils
-                            </Link>
-                        </li>
-                        <li>
-                            <Link className="text-charcoal/75 hover:text-charcoal" to="/shop?category=Spices">
-                                Spices
-                            </Link>
-                        </li>
-                        <li>
-                            <Link className="text-charcoal/75 hover:text-charcoal" to="/shop?category=Gift Sets">
-                                Gift Sets
-                            </Link>
-                        </li>
-                    </ul>
-                </div>
-
-                <div className="lg:col-span-2">
-                    <h3 className="font-heading text-lg">Contact</h3>
-                    <ul className="mt-3 space-y-2 text-sm text-charcoal/75">
-                        <li>
-                            <span className="font-semibold text-charcoal">Phone:</span> {brand.phone}
-                        </li>
-                        <li>
-                            <span className="font-semibold text-charcoal">Email:</span> {brand.email}
-                        </li>
-                        <li>
-                            <span className="font-semibold text-charcoal">Website:</span> {brand.website}
-                        </li>
+                <div>
+                    <h3 style={sectionHeading}>Contact</h3>
+                    <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: '0.75rem', color: 'rgba(27,67,50,0.8)' }}>
+                        <li><strong>Phone:</strong> {brand.phone}</li>
+                        <li><strong>Email:</strong> {brand.email}</li>
+                        <li><strong>Website:</strong> {brand.website}</li>
                     </ul>
                 </div>
             </div>
-
-            <div className="border-t border-forest/10">
-                <div className="container-page py-5 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between text-sm text-charcoal/70">
-                    <p>© 2026 Velmora Essential Oils and spices. All Rights Reserved. Designed by <span><a href="https://www.seyontech.in/" target="_blank" rel="noreferrer" className="text-blue-500 underline hover:text-charcoal transition-colors">Seyontech Digital media Solutions</a></span></p>
+            <div style={{ borderTop: '1px solid rgba(27,67,50,0.1)', padding: '1.25rem 2rem' }}>
+                <div style={{ maxWidth: '1200px', margin: '0 auto', display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '0.75rem', fontSize: '0.9rem', color: 'rgba(27,67,50,0.7)' }}>
+                    <p style={{ margin: 0 }}>
+                        © 2026 Velmora Essential Oils and Spices. All Rights Reserved.
+                    </p>
+                    <p style={{ margin: 0 }}>
+                        Designed by <a href="https://www.seyontech.in/" target="_blank" rel="noreferrer" style={{ color: '#1B4332', textDecoration: 'underline' }}>Seyontech Digital Media Solutions</a>
+                    </p>
                 </div>
             </div>
         </footer>
